@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:06:07+00:00",
+ "updated": "2026-12-01T12:07:36+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -13,11 +13,11 @@
   },
   {
    "team": "HoMiTho",
-   "score": 0.97582,
-   "date": "2026-11-30T14:41:06+00:00",
-   "issue": 8,
+   "score": 0.97783,
+   "date": "2026-12-01T12:07:35+00:00",
+   "issue": 12,
    "description": "",
-   "n_submissions": 6,
+   "n_submissions": 7,
    "baseline": false
   },
   {
