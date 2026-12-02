@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-01T20:13:42+00:00",
+ "updated": "2026-12-02T12:29:35+00:00",
  "metric": "Dice moyen",
  "rows": [
+  {
+   "team": "Pronote team",
+   "score": 0.993,
+   "date": "2026-12-02T12:29:34+00:00",
+   "issue": 14,
+   "description": "",
+   "n_submissions": 2,
+   "baseline": false
+  },
   {
    "team": "Les Vieux Briscards",
    "score": 0.9892,
@@ -28,15 +37,6 @@
    "description": "",
    "n_submissions": 1,
    "baseline": true
-  },
-  {
-   "team": "Pronote team",
-   "score": 0.64279,
-   "date": "2026-11-30T22:25:05+00:00",
-   "issue": 10,
-   "description": "",
-   "n_submissions": 1,
-   "baseline": false
   },
   {
    "team": "Baseline (seuillage)",
