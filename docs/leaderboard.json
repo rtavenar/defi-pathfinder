@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:50:18+00:00",
+ "updated": "2026-12-04T14:15:57+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -12,21 +12,21 @@
    "baseline": false
   },
   {
+   "team": "HoMiTho",
+   "score": 0.98989,
+   "date": "2026-12-04T14:15:55+00:00",
+   "issue": 22,
+   "description": "",
+   "n_submissions": 16,
+   "baseline": false
+  },
+  {
    "team": "Les Vieux Briscards",
    "score": 0.9892,
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
    "description": "",
    "n_submissions": 1,
-   "baseline": false
-  },
-  {
-   "team": "HoMiTho",
-   "score": 0.9873,
-   "date": "2026-12-04T13:21:12+00:00",
-   "issue": 20,
-   "description": "",
-   "n_submissions": 15,
    "baseline": false
   },
   {
