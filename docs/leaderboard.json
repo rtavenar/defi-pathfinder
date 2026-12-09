@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-09T22:44:47+00:00",
+ "updated": "2026-12-09T23:08:44+00:00",
  "metric": "Dice moyen",
  "rows": [
+  {
+   "team": "HoMiTho",
+   "score": 0.99503,
+   "date": "2026-12-09T23:08:43+00:00",
+   "issue": 39,
+   "description": "",
+   "n_submissions": 30,
+   "baseline": false
+  },
   {
    "team": "Pronote team",
    "score": 0.99382,
@@ -9,15 +18,6 @@
    "issue": 38,
    "description": "",
    "n_submissions": 3,
-   "baseline": false
-  },
-  {
-   "team": "HoMiTho",
-   "score": 0.99305,
-   "date": "2026-12-09T22:39:31+00:00",
-   "issue": 37,
-   "description": "",
-   "n_submissions": 29,
    "baseline": false
   },
   {
