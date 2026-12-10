@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:08:44+00:00",
+ "updated": "2026-12-10T14:48:29+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -13,11 +13,11 @@
   },
   {
    "team": "Pronote team",
-   "score": 0.99382,
-   "date": "2026-12-09T22:44:46+00:00",
-   "issue": 38,
+   "score": 0.99476,
+   "date": "2026-12-10T14:48:27+00:00",
+   "issue": 40,
    "description": "",
-   "n_submissions": 3,
+   "n_submissions": 4,
    "baseline": false
   },
   {
