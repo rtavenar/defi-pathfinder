@@ -385,5 +385,14 @@
   "date": "2026-12-11T18:42:37+00:00",
   "public_score": 0.99588,
   "description": ""
+ },
+ {
+  "team": "Pronote team",
+  "user": "Doba97",
+  "issue": 47,
+  "url": "https://github.com/user-attachments/files/36271194/submission_SORO.zip",
+  "date": "2026-12-12T22:48:51+00:00",
+  "public_score": 0.93676,
+  "description": "U-Net 6 niveaux élaguant la composante reliée au disque (entrée image+disque+candidate), BCE masquée + Dice, 30 époques,"
  }
 ]
