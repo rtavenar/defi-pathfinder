@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:48:53+00:00",
+ "updated": "2026-12-13T02:24:43+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -17,7 +17,7 @@
    "date": "2026-12-11T18:42:37+00:00",
    "issue": 46,
    "description": "",
-   "n_submissions": 6,
+   "n_submissions": 7,
    "baseline": false
   },
   {
