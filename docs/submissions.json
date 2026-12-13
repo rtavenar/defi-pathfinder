@@ -448,5 +448,14 @@
   "date": "2026-12-13T17:56:29+00:00",
   "public_score": 0.98159,
   "description": "U-Net 6 niveaux élaguant la composante reliée au disque (dilatation 4), BCE masquée + Dice, 60 époques, TTA + post-trait"
+ },
+ {
+  "team": "Datactive",
+  "user": "MiraFami",
+  "issue": 54,
+  "url": "https://github.com/user-attachments/files/36296322/submission.zip",
+  "date": "2026-12-13T22:39:20+00:00",
+  "public_score": 0.62748,
+  "description": ""
  }
 ]
