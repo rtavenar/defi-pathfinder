@@ -412,5 +412,14 @@
   "date": "2026-12-13T02:33:30+00:00",
   "public_score": 0.96098,
   "description": "U-Net 6 niveaux élaguant la composante reliée au disque, BCE masquée + Dice, 60 époques, TTA + post-traitement, sans pré"
+ },
+ {
+  "team": "SOPHOS",
+  "user": "yann-Kouton",
+  "issue": 50,
+  "url": "https://github.com/user-attachments/files/36283171/submission.zip",
+  "date": "2026-12-13T12:04:04+00:00",
+  "public_score": 0.96104,
+  "description": "U-Net 5 niveaux + coordonnées + convolutions dilatées, BCE+Dice, 30 époques, sans pré-entraînement"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:33:32+00:00",
+ "updated": "2026-12-13T12:04:05+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -26,6 +26,15 @@
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
    "description": "",
+   "n_submissions": 1,
+   "baseline": false
+  },
+  {
+   "team": "SOPHOS",
+   "score": 0.96104,
+   "date": "2026-12-13T12:04:04+00:00",
+   "issue": 50,
+   "description": "U-Net 5 niveaux + coordonnées + convolutions dilatées, BCE+Dice, 30 époques, sans pré-entraînement",
    "n_submissions": 1,
    "baseline": false
   },
