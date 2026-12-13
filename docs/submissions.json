@@ -439,5 +439,14 @@
   "date": "2026-12-13T14:37:29+00:00",
   "public_score": 0.98287,
   "description": ""
+ },
+ {
+  "team": "Pronote team",
+  "user": "Doba97",
+  "issue": 53,
+  "url": "https://github.com/user-attachments/files/36291000/submission_d4.zip",
+  "date": "2026-12-13T17:56:29+00:00",
+  "public_score": 0.98159,
+  "description": "U-Net 6 niveaux élaguant la composante reliée au disque (dilatation 4), BCE masquée + Dice, 60 époques, TTA + post-trait"
  }
 ]
