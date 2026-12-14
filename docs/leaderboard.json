@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:22:32+00:00",
+ "updated": "2026-12-14T20:44:10+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -21,21 +21,21 @@
    "baseline": false
   },
   {
+   "team": "SOPHOS",
+   "score": 0.99091,
+   "date": "2026-12-14T20:44:08+00:00",
+   "issue": 56,
+   "description": "",
+   "n_submissions": 5,
+   "baseline": false
+  },
+  {
    "team": "Les Vieux Briscards",
    "score": 0.9892,
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
    "description": "",
    "n_submissions": 1,
-   "baseline": false
-  },
-  {
-   "team": "SOPHOS",
-   "score": 0.98829,
-   "date": "2026-12-14T01:22:30+00:00",
-   "issue": 55,
-   "description": "",
-   "n_submissions": 4,
    "baseline": false
   },
   {
