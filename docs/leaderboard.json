@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:24:45+00:00",
+ "updated": "2026-12-15T19:32:51+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -34,6 +34,15 @@
    "score": 0.9892,
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
+   "description": "",
+   "n_submissions": 1,
+   "baseline": false
+  },
+  {
+   "team": "Neural Minds",
+   "score": 0.97525,
+   "date": "2026-12-15T19:32:50+00:00",
+   "issue": 58,
    "description": "",
    "n_submissions": 1,
    "baseline": false
