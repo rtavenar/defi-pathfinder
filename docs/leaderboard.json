@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:30:10+00:00",
+ "updated": "2026-12-17T08:59:28+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -22,11 +22,11 @@
   },
   {
    "team": "SOPHOS",
-   "score": 0.99091,
-   "date": "2026-12-14T20:44:08+00:00",
-   "issue": 56,
+   "score": 0.99146,
+   "date": "2026-12-17T08:59:27+00:00",
+   "issue": 65,
    "description": "",
-   "n_submissions": 5,
+   "n_submissions": 6,
    "baseline": false
   },
   {
