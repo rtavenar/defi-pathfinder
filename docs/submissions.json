@@ -574,5 +574,14 @@
   "date": "2026-12-17T14:16:44+00:00",
   "public_score": 0.98861,
   "description": "pré-entraîné ImageNet"
+ },
+ {
+  "team": "Pronote team",
+  "user": "Doba97",
+  "issue": 68,
+  "url": "https://github.com/user-attachments/files/36509419/submission_fusion_v1.zip",
+  "date": "2026-12-17T16:15:25+00:00",
+  "public_score": 0.98704,
+  "description": "Fusion U-Net d'élagage (dilatation 4) + traceur de tirets (recherche en faisceau, classifieur gradient boosting), sans p"
  }
 ]
