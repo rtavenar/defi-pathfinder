@@ -583,5 +583,14 @@
   "date": "2026-12-17T16:15:25+00:00",
   "public_score": 0.98704,
   "description": "Fusion U-Net d'élagage (dilatation 4) + traceur de tirets (recherche en faisceau, classifieur gradient boosting), sans p"
+ },
+ {
+  "team": "SOPHOS",
+  "user": "yann-Kouton",
+  "issue": 69,
+  "url": "https://github.com/user-attachments/files/36509977/submission.zip",
+  "date": "2026-12-17T16:28:29+00:00",
+  "public_score": 0.99152,
+  "description": ""
  }
 ]
