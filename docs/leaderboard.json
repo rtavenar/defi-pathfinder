@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:13:59+00:00",
+ "updated": "2026-12-17T14:16:46+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -35,6 +35,15 @@
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
    "description": "",
+   "n_submissions": 1,
+   "baseline": false
+  },
+  {
+   "team": "Stark",
+   "score": 0.98861,
+   "date": "2026-12-17T14:16:44+00:00",
+   "issue": 67,
+   "description": "pré-entraîné ImageNet",
    "n_submissions": 1,
    "baseline": false
   },

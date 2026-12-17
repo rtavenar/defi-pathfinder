@@ -565,5 +565,14 @@
   "date": "2026-12-17T14:13:58+00:00",
   "public_score": 0.99783,
   "description": ""
+ },
+ {
+  "team": "Stark",
+  "user": "ChristopherTape",
+  "issue": 67,
+  "url": "https://github.com/user-attachments/files/36498051/submission.zip",
+  "date": "2026-12-17T14:16:44+00:00",
+  "public_score": 0.98861,
+  "description": "pré-entraîné ImageNet"
  }
 ]
