@@ -592,5 +592,14 @@
   "date": "2026-12-17T16:28:29+00:00",
   "public_score": 0.99152,
   "description": ""
+ },
+ {
+  "team": "Pronote team",
+  "user": "Doba97",
+  "issue": 70,
+  "url": "https://github.com/user-attachments/files/36512216/submission_fusion_v2.zip",
+  "date": "2026-12-17T17:26:30+00:00",
+  "public_score": 0.98881,
+  "description": "Fusion U-Net d'élagage (dilatation 4) + traceur de tirets v2 (recherche en faisceau, classifieur gradient boosting), san"
  }
 ]
