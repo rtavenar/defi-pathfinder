@@ -628,5 +628,14 @@
   "date": "2026-12-18T10:14:51+00:00",
   "public_score": 0.65054,
   "description": "U-Net 4 niveaux, perte BCE + Dice, 5 époques, sans pré-entraînement"
+ },
+ {
+  "team": "HoMiTho",
+  "user": "NguyenHuyHoangRennes2",
+  "issue": 74,
+  "url": "https://github.com/user-attachments/files/36563764/submission_.zip",
+  "date": "2026-12-18T18:20:28+00:00",
+  "public_score": 0.99726,
+  "description": ""
  }
 ]
