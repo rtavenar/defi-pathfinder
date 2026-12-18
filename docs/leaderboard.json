@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:48:12+00:00",
+ "updated": "2026-12-18T10:14:52+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -63,6 +63,15 @@
    "issue": 63,
    "description": "",
    "n_submissions": 4,
+   "baseline": false
+  },
+  {
+   "team": "Fil d'Ariane",
+   "score": 0.65054,
+   "date": "2026-12-18T10:14:51+00:00",
+   "issue": 73,
+   "description": "U-Net 4 niveaux, perte BCE + Dice, 5 époques, sans pré-entraînement",
+   "n_submissions": 1,
    "baseline": false
   },
   {

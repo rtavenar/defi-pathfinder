@@ -619,5 +619,14 @@
   "date": "2026-12-17T23:48:10+00:00",
   "public_score": 0.99711,
   "description": ""
+ },
+ {
+  "team": "Fil d'Ariane",
+  "user": "masscamara1225-beep",
+  "issue": 73,
+  "url": "https://github.com/user-attachments/files/36542491/submission.zip",
+  "date": "2026-12-18T10:14:51+00:00",
+  "public_score": 0.65054,
+  "description": "U-Net 4 niveaux, perte BCE + Dice, 5 époques, sans pré-entraînement"
  }
 ]
