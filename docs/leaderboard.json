@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:20:30+00:00",
+ "updated": "2026-12-18T19:39:19+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -30,21 +30,21 @@
    "baseline": false
   },
   {
+   "team": "Stark",
+   "score": 0.98983,
+   "date": "2026-12-18T19:39:18+00:00",
+   "issue": 75,
+   "description": "Modèles pré-entraînés",
+   "n_submissions": 3,
+   "baseline": false
+  },
+  {
    "team": "Les Vieux Briscards",
    "score": 0.9892,
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
    "description": "",
    "n_submissions": 1,
-   "baseline": false
-  },
-  {
-   "team": "Stark",
-   "score": 0.98901,
-   "date": "2026-12-17T19:04:45+00:00",
-   "issue": 71,
-   "description": "pré-entraîné ImageNet",
-   "n_submissions": 2,
    "baseline": false
   },
   {
