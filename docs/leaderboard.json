@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:39:19+00:00",
+ "updated": "2026-12-18T20:04:56+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -54,6 +54,15 @@
    "issue": 58,
    "description": "",
    "n_submissions": 2,
+   "baseline": false
+  },
+  {
+   "team": "crew",
+   "score": 0.96674,
+   "date": "2026-12-18T20:04:54+00:00",
+   "issue": 76,
+   "description": "",
+   "n_submissions": 1,
    "baseline": false
   },
   {
