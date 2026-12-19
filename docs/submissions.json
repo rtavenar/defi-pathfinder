@@ -691,5 +691,14 @@
   "date": "2026-12-18T23:48:01+00:00",
   "public_score": 0.99712,
   "description": ""
+ },
+ {
+  "team": "Stark",
+  "user": "ChristopherTape",
+  "issue": 81,
+  "url": "https://github.com/user-attachments/files/36595460/submission_A0.3_HR0.5_E0.2_seuil0.45.zip",
+  "date": "2026-12-19T18:14:23+00:00",
+  "public_score": 0.99001,
+  "description": "Modèles pré-entraînés"
  }
 ]
