@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:38:44+00:00",
+ "updated": "2026-12-21T11:13:40+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -66,6 +66,15 @@
    "baseline": false
   },
   {
+   "team": "Fil d'Ariane",
+   "score": 0.90727,
+   "date": "2026-12-21T11:13:38+00:00",
+   "issue": 90,
+   "description": "U-Net 6 niveaux + post-traitement, sans pré-entraînement",
+   "n_submissions": 2,
+   "baseline": false
+  },
+  {
    "team": "Datactive",
    "score": 0.8821,
    "date": "2026-12-16T19:58:06+00:00",
@@ -81,15 +90,6 @@
    "issue": 89,
    "description": "",
    "n_submissions": 3,
-   "baseline": false
-  },
-  {
-   "team": "Fil d'Ariane",
-   "score": 0.65054,
-   "date": "2026-12-18T10:14:51+00:00",
-   "issue": 73,
-   "description": "U-Net 4 niveaux, perte BCE + Dice, 5 époques, sans pré-entraînement",
-   "n_submissions": 1,
    "baseline": false
   },
   {
