@@ -799,5 +799,14 @@
   "date": "2026-12-21T16:21:45+00:00",
   "public_score": 0.9929,
   "description": "Suiveur de chemin + correcteur U-Net 7 canaux à goulot Mamba (3 couches, 4 sens), 8 époques"
+ },
+ {
+  "team": "Fanga",
+  "user": "DanielYahiri",
+  "issue": 93,
+  "url": "https://github.com/user-attachments/files/36662195/submission_mamba_v4.zip",
+  "date": "2026-12-21T16:26:20+00:00",
+  "public_score": 0.9929,
+  "description": ""
  }
 ]

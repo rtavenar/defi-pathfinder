@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:21:47+00:00",
+ "updated": "2026-12-21T16:26:22+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -26,7 +26,7 @@
    "date": "2026-12-21T16:21:45+00:00",
    "issue": 92,
    "description": "Suiveur de chemin + correcteur U-Net 7 canaux à goulot Mamba (3 couches, 4 sens), 8 époques",
-   "n_submissions": 1,
+   "n_submissions": 2,
    "baseline": false
   },
   {
