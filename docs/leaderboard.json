@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:47:39+00:00",
+ "updated": "2026-12-21T02:28:28+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -75,6 +75,15 @@
    "baseline": false
   },
   {
+   "team": "Excellentis",
+   "score": 0.84636,
+   "date": "2026-12-21T02:28:27+00:00",
+   "issue": 88,
+   "description": "",
+   "n_submissions": 2,
+   "baseline": false
+  },
+  {
    "team": "Fil d'Ariane",
    "score": 0.65054,
    "date": "2026-12-18T10:14:51+00:00",
@@ -91,15 +100,6 @@
    "description": "",
    "n_submissions": 1,
    "baseline": true
-  },
-  {
-   "team": "Excellentis",
-   "score": 0.64172,
-   "date": "2026-12-21T01:47:37+00:00",
-   "issue": 87,
-   "description": "",
-   "n_submissions": 1,
-   "baseline": false
   },
   {
    "team": "Baseline (seuillage)",
