@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:26:58+00:00",
+ "updated": "2026-12-22T17:54:48+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -9,6 +9,15 @@
    "issue": 85,
    "description": "",
    "n_submissions": 45,
+   "baseline": false
+  },
+  {
+   "team": "Stark",
+   "score": 0.99735,
+   "date": "2026-12-22T17:54:47+00:00",
+   "issue": 99,
+   "description": "",
+   "n_submissions": 6,
    "baseline": false
   },
   {
@@ -36,15 +45,6 @@
    "issue": 83,
    "description": "",
    "n_submissions": 9,
-   "baseline": false
-  },
-  {
-   "team": "Stark",
-   "score": 0.99036,
-   "date": "2026-12-20T19:17:04+00:00",
-   "issue": 86,
-   "description": "",
-   "n_submissions": 5,
    "baseline": false
   },
   {
