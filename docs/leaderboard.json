@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-23T06:14:17+00:00",
+ "updated": "2026-12-23T14:27:05+00:00",
  "metric": "Dice moyen",
  "rows": [
+  {
+   "team": "Fanga",
+   "score": 1.0,
+   "date": "2026-12-23T14:27:03+00:00",
+   "issue": 105,
+   "description": "",
+   "n_submissions": 3,
+   "baseline": false
+  },
   {
    "team": "Stark",
    "score": 0.99883,
@@ -27,15 +36,6 @@
    "issue": 46,
    "description": "",
    "n_submissions": 14,
-   "baseline": false
-  },
-  {
-   "team": "Fanga",
-   "score": 0.9929,
-   "date": "2026-12-21T16:21:45+00:00",
-   "issue": 92,
-   "description": "Suiveur de chemin + correcteur U-Net 7 canaux à goulot Mamba (3 couches, 4 sens), 8 époques",
-   "n_submissions": 2,
    "baseline": false
   },
   {
