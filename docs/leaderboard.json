@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:27:05+00:00",
+ "updated": "2026-12-23T14:42:30+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -13,11 +13,11 @@
   },
   {
    "team": "Stark",
-   "score": 0.99883,
-   "date": "2026-12-23T04:18:13+00:00",
-   "issue": 103,
+   "score": 0.99977,
+   "date": "2026-12-23T14:42:29+00:00",
+   "issue": 106,
    "description": "",
-   "n_submissions": 9,
+   "n_submissions": 10,
    "baseline": false
   },
   {
