@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:12:41+00:00",
+ "updated": "2026-12-23T17:29:08+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -48,6 +48,15 @@
    "baseline": false
   },
   {
+   "team": "Fil d'Ariane",
+   "score": 0.9939,
+   "date": "2026-12-23T17:29:06+00:00",
+   "issue": 110,
+   "description": "",
+   "n_submissions": 4,
+   "baseline": false
+  },
+  {
    "team": "SOPHOS",
    "score": 0.9925,
    "date": "2026-12-20T06:57:41+00:00",
@@ -63,15 +72,6 @@
    "issue": 3,
    "description": "",
    "n_submissions": 1,
-   "baseline": false
-  },
-  {
-   "team": "Fil d'Ariane",
-   "score": 0.98888,
-   "date": "2026-12-23T06:14:15+00:00",
-   "issue": 104,
-   "description": "",
-   "n_submissions": 3,
    "baseline": false
   },
   {
