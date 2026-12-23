@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-22T19:20:56+00:00",
+ "updated": "2026-12-23T02:31:41+00:00",
  "metric": "Dice moyen",
  "rows": [
+  {
+   "team": "Stark",
+   "score": 0.99857,
+   "date": "2026-12-23T02:31:40+00:00",
+   "issue": 101,
+   "description": "",
+   "n_submissions": 7,
+   "baseline": false
+  },
   {
    "team": "HoMiTho",
    "score": 0.99832,
@@ -9,15 +18,6 @@
    "issue": 85,
    "description": "",
    "n_submissions": 45,
-   "baseline": false
-  },
-  {
-   "team": "Stark",
-   "score": 0.99735,
-   "date": "2026-12-22T17:54:47+00:00",
-   "issue": 99,
-   "description": "",
-   "n_submissions": 6,
    "baseline": false
   },
   {
