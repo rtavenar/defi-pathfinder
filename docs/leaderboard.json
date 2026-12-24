@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:15:44+00:00",
+ "updated": "2026-12-24T22:52:42+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -21,21 +21,21 @@
    "baseline": false
   },
   {
+   "team": "Pronote team",
+   "score": 1.0,
+   "date": "2026-12-24T22:52:40+00:00",
+   "issue": 120,
+   "description": "",
+   "n_submissions": 17,
+   "baseline": false
+  },
+  {
    "team": "Stark",
    "score": 0.99977,
    "date": "2026-12-23T14:42:29+00:00",
    "issue": 106,
    "description": "",
    "n_submissions": 10,
-   "baseline": false
-  },
-  {
-   "team": "Pronote team",
-   "score": 0.99951,
-   "date": "2026-12-24T13:00:46+00:00",
-   "issue": 117,
-   "description": "",
-   "n_submissions": 16,
    "baseline": false
   },
   {
