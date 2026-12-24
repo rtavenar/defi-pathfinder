@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:34:37+00:00",
+ "updated": "2026-12-24T00:38:27+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -66,21 +66,21 @@
    "baseline": false
   },
   {
+   "team": "crew",
+   "score": 0.99014,
+   "date": "2026-12-24T00:38:25+00:00",
+   "issue": 112,
+   "description": "",
+   "n_submissions": 5,
+   "baseline": false
+  },
+  {
    "team": "Les Vieux Briscards",
    "score": 0.9892,
    "date": "2026-11-20T18:13:38+00:00",
    "issue": 3,
    "description": "",
    "n_submissions": 1,
-   "baseline": false
-  },
-  {
-   "team": "crew",
-   "score": 0.98763,
-   "date": "2026-12-23T20:34:36+00:00",
-   "issue": 111,
-   "description": "",
-   "n_submissions": 4,
    "baseline": false
   },
   {
