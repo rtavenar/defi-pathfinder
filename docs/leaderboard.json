@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:15:18+00:00",
+ "updated": "2026-12-24T21:15:44+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -39,21 +39,21 @@
    "baseline": false
   },
   {
+   "team": "SOPHOS",
+   "score": 0.99854,
+   "date": "2026-12-24T21:15:42+00:00",
+   "issue": 119,
+   "description": "",
+   "n_submissions": 12,
+   "baseline": false
+  },
+  {
    "team": "HoMiTho",
    "score": 0.99832,
    "date": "2026-12-20T16:58:58+00:00",
    "issue": 85,
    "description": "",
    "n_submissions": 45,
-   "baseline": false
-  },
-  {
-   "team": "SOPHOS",
-   "score": 0.9974,
-   "date": "2026-12-24T12:37:38+00:00",
-   "issue": 116,
-   "description": "",
-   "n_submissions": 11,
    "baseline": false
   },
   {
