@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:38:27+00:00",
+ "updated": "2026-12-24T00:53:15+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -102,6 +102,15 @@
    "baseline": false
   },
   {
+   "team": "Bibang",
+   "score": 0.97498,
+   "date": "2026-12-24T00:53:13+00:00",
+   "issue": 113,
+   "description": "",
+   "n_submissions": 2,
+   "baseline": false
+  },
+  {
    "team": "Hackteur",
    "score": 0.94325,
    "date": "2026-12-21T22:14:28+00:00",
@@ -126,15 +135,6 @@
    "issue": 89,
    "description": "",
    "n_submissions": 3,
-   "baseline": false
-  },
-  {
-   "team": "Bibang",
-   "score": 0.85351,
-   "date": "2026-12-23T16:27:24+00:00",
-   "issue": 108,
-   "description": "",
-   "n_submissions": 1,
    "baseline": false
   },
   {
