@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:20:29+00:00",
+ "updated": "2026-12-24T12:37:40+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -39,6 +39,15 @@
    "baseline": false
   },
   {
+   "team": "SOPHOS",
+   "score": 0.9974,
+   "date": "2026-12-24T12:37:38+00:00",
+   "issue": 116,
+   "description": "",
+   "n_submissions": 11,
+   "baseline": false
+  },
+  {
    "team": "Pronote team",
    "score": 0.99723,
    "date": "2026-12-24T10:20:27+00:00",
@@ -54,15 +63,6 @@
    "issue": 110,
    "description": "",
    "n_submissions": 4,
-   "baseline": false
-  },
-  {
-   "team": "SOPHOS",
-   "score": 0.99351,
-   "date": "2026-12-24T09:31:05+00:00",
-   "issue": 114,
-   "description": "",
-   "n_submissions": 10,
    "baseline": false
   },
   {
