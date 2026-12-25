@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:20:47+00:00",
+ "updated": "2026-12-25T18:50:44+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -108,6 +108,15 @@
    "issue": 58,
    "description": "",
    "n_submissions": 2,
+   "baseline": false
+  },
+  {
+   "team": "OUT OF TOKENS",
+   "score": 0.96961,
+   "date": "2026-12-25T18:50:43+00:00",
+   "issue": 124,
+   "description": "",
+   "n_submissions": 1,
    "baseline": false
   },
   {
