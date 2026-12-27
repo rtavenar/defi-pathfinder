@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:17:46+00:00",
+ "updated": "2026-12-27T00:34:54+00:00",
  "metric": "Dice moyen",
  "rows": [
   {
@@ -58,11 +58,11 @@
   },
   {
    "team": "Datactive",
-   "score": 0.9954,
-   "date": "2026-12-26T23:17:45+00:00",
-   "issue": 125,
+   "score": 0.99587,
+   "date": "2026-12-27T00:34:52+00:00",
+   "issue": 126,
    "description": "",
-   "n_submissions": 5,
+   "n_submissions": 6,
    "baseline": false
   },
   {
